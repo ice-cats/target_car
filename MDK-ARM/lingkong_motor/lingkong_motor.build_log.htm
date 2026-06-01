@@ -1,0 +1,65 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¶ÃVision V5.38.0.0
+Copyright (C) 2022 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: ice ice, ice, LIC=CZLZX-H27IU-Z9QG9-4QYA5-06QJD-PEQK0
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.38.0.0
+Toolchain Path:  D:\software\tools\keil5_v5.38\core\ARM\ARMCCV5\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.38.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      Segger\JL2CM3.dll V2.99.42.0
+Dialog DLL:      TCM.DLL V1.56.4.0
+ 
+<h2>Project:</h2>
+D:\data\rmCode\mimo\lingkong_ms9025\lingkong_motor\MDK-ARM\lingkong_motor.uvprojx
+Project File Date:  06/01/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\software\tools\keil5_v5.38\core\ARM\ARMCCV5\Bin'
+Build target 'lingkong_motor'
+compiling stm32f4xx_it.c...
+compiling remote_control.c...
+compiling freertos.c...
+../Core/Src/freertos.c(57): warning:  #550-D: variable "motor_running"  was set but never used
+  static uint8_t motor_running = 0;       // ÁîµÊú∫ËøêË°åÁä∂ÊÄ?
+../Core/Src/freertos.c: 1 warning, 0 errors
+linking...
+Program Size: Code=15172 RO-data=592 RW-data=180 ZI-data=20644  
+FromELF: creating hex file...
+"lingkong_motor\lingkong_motor.axf" - 0 Error(s), 1 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.9.0.pack
+                ARM.CMSIS.5.9.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.6.0
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F4xx_DFP.3.1.1.pack
+                Keil.STM32F4xx_DFP.3.1.1
+                STMicroelectronics STM32F4 Series Device Support
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_lingkong_motor
+  D:/software/tools/keil5_v5.38/pack/ARM/CMSIS/5.9.0/CMSIS/Core/Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.6.0
+      Include file:  CMSIS/Core/Include/tz_context.h
+Build Time Elapsed:  00:00:04
+</pre>
+</body>
+</html>

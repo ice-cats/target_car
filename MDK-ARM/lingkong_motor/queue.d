@@ -1,0 +1,15 @@
+lingkong_motor\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/queue.c
+lingkong_motor\queue.o: D:\software\tools\keil5_v5.38\core\ARM\ARMCCV5\Bin\..\include\stdlib.h
+lingkong_motor\queue.o: D:\software\tools\keil5_v5.38\core\ARM\ARMCCV5\Bin\..\include\string.h
+lingkong_motor\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+lingkong_motor\queue.o: D:\software\tools\keil5_v5.38\core\ARM\ARMCCV5\Bin\..\include\stddef.h
+lingkong_motor\queue.o: D:\software\tools\keil5_v5.38\core\ARM\ARMCCV5\Bin\..\include\stdint.h
+lingkong_motor\queue.o: ../Core/Inc/FreeRTOSConfig.h
+lingkong_motor\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+lingkong_motor\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+lingkong_motor\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+lingkong_motor\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+lingkong_motor\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+lingkong_motor\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+lingkong_motor\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+lingkong_motor\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
